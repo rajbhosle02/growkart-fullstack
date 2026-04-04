@@ -7,20 +7,31 @@ GrowKart is a full-stack e-commerce web application designed for selling plants 
 
 ### 🔹 Languages & Technologies
 
-* Java
-* JavaScript
-* React.js
-* Spring Boot
-* MySQL
-* HTML
-* CSS
+- Java  
+  ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+
+- JavaScript  
+
+- React.js  
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+- Spring Boot  
+  ![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot)
+
+- MySQL  
+  ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql)
+
+- HTML  
+
+- CSS  
+
 
 ### 🔹 Tools & Libraries
 
-* Axios
-* React Router
-* Spring Security (JWT)
-* Razorpay
+- Axios  
+- React Router  
+- Spring Security (JWT)  
+- Razorpay  
 
 ## 🚀 Features
 
