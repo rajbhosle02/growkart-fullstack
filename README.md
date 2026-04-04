@@ -3,6 +3,24 @@
 GrowKart is a full-stack e-commerce web application designed for selling plants online. It allows users to browse plants, place orders, and manage their purchases, while providing admin functionalities for managing products and users.
 
 ---
+## 🧑‍💻 Tech Stack
+
+### 🔹 Languages & Technologies
+
+* Java
+* JavaScript
+* React.js
+* Spring Boot
+* MySQL
+* HTML
+* CSS
+
+### 🔹 Tools & Libraries
+
+* Axios
+* React Router
+* Spring Security (JWT)
+* Razorpay
 
 ## 🚀 Features
 
@@ -49,8 +67,8 @@ GrowKart is a full-stack e-commerce web application designed for selling plants 
 ## 📂 Project Structure
 
 growkart-fullstack
-├── growkart (Frontend - React)
-├── growkart-backend (Spring Boot Backend)
+    growkart (Frontend - React)
+    growkart-backend (Spring Boot Backend)
 
 ---
 
